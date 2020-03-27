@@ -18,3 +18,4 @@ lrwxrwxrwx. 1 rpernak blue 90 Jan 16  2019 rrtmgp-lw-inputs-outputs-clear.nc -> 
 * make the directories
 * move the `.npz` files (16 for up and down) to the directories
 * in the constructor (`__init__()`) of the `combineBandmerge` class, un-hard-code strings to the references and executable.
+* ew, nomenclature is pretty bad: `e2e_modify_optimization.py` is really end-to-end _plotting_, `make_config_files.py` does more than just plotting and is the real end-to-end script.
