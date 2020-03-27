@@ -1,3 +1,5 @@
+# By-Band Optimization
+
 * start with https://github.com/pernak18/diff_angle_optimize#by-band-optimization- (can skip over everything before that section)
 * point reference netCDF files to test suite (need a link for this):
 ```
@@ -10,3 +12,7 @@ lrwxrwxrwx. 1 rpernak blue 90 Jan 16  2019 rrtmgp-lw-inputs-outputs-clear.nc -> 
 * copy `/nas/project/p2097/rpernak/diff_angle_optimize/rrtmgp-lw-inputs-outputs-default.nc` to working directory
 * in `angle_optimize.py`, you see at the bottom (in `main()`) that i instantiate an object called `newRefObj` with a bunch of parameters in a dictionary; i need you to change the path value for the `notebook_path` key to something that exists on your machine. the directory is the important part -- the file should be created by the code
 
+# Modifying the Optimization
+
+* make the directories
+* move the `.npz` files (16 for up and down) to the directories
