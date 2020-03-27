@@ -1,6 +1,7 @@
 # By-Band Optimization
 
 * start with https://github.com/pernak18/diff_angle_optimize#by-band-optimization- (can skip over everything before that section)
+* CHANGE THE DEFAULT RANK TO LINEAR
 * point reference netCDF files to test suite (need a link for this):
 ```
 % ls -l rrtmgp-lw-inputs-outputs-clear-ang-3.nc
